@@ -1,1 +1,1 @@
-### Thingking Machine (chinfrp)
+### Predicting Machine (chinfrp)
